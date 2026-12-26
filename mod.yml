@@ -1,6 +1,6 @@
 title: Mirage Arena Reborn - Lock-on Fix (optional)
 originalAuthor: Yokimitsuro
-description: Only if the lock-on marker or the Shotlock display is missing in the fight against Sephiroth. Needs Mirage Arena Reborn. If you see them already, do not install it.
+description: Only if the lock-on marker or the Shotlock display is missing in one of the new fights. Needs Mirage Arena Reborn. If you see them already, do not install it.
 game: bbs
 assets:
 - name: kh1fx/lockonfix.flag
